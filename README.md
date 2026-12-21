@@ -133,8 +133,8 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/guia-segura">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/guia-segura-activo-dark.png">
-          <img src="./assets/cards/guia-segura-activo-light.png" alt="Guía segura, bastón ultrasónico InnovaTecNM" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/guia-segura-card-dark.png">
+          <img src="./assets/cards/guia-segura-card-light.png" alt="Guía segura, bastón ultrasónico" width="100%">
         </picture>
       </a>
       <p align="center">
