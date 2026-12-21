@@ -136,12 +136,14 @@
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/contacto-inteligente-dark.png">
-        <img src="./assets/cards/contacto-inteligente-light.png" alt="Contacto inteligente UI InnovaTecNM, en mantenimiento" width="100%">
-      </picture>
+      <a href="https://github.com/CyberPenguin777/fergia-ui">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/contacto-inteligente-dark.png">
+          <img src="./assets/cards/contacto-inteligente-light.png" alt="Fergía UI, interfaz móvil en Flutter" width="100%">
+        </picture>
+      </a>
       <p align="center">
-        <img src="./assets/btn-mantenimiento.svg" alt="En mantenimiento" height="32">
+        <a href="https://github.com/CyberPenguin777/fergia-ui"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
@@ -165,14 +167,14 @@
   <h2>Otros repositorios</h2>
 </div>
 
-| Repositorio | Área | Qué resuelve |
-| :--- | :--- | :--- |
-| [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | Reúne 17 prácticas y proyectos de la carrera en un solo lugar. |
-| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/Proyecto-final-de-graficaci-n) | Gráficos 3D | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro. |
-| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/Monitor-UCI-en-ensamblador) | Bajo nivel | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits. |
-| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/Analizador-sem-ntico-de-Pascal) | Compiladores | Validación de tipos y tabla de símbolos para Pascal en PHP. |
-| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/Sistema-solar-interactivo) | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
-| [Comunitour](https://github.com/CyberPenguin777/Comunitour) | Web | Prototipo de turismo comunitario actualizado a su versión más completa. |
+| Repositorio                                                                                         | Área                   | Qué resuelve                                                              |
+| :-------------------------------------------------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------ |
+| [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 17 prácticas y proyectos de la carrera en un solo lugar.            |
+| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/Proyecto-final-de-graficaci-n)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
+| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/Monitor-UCI-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
+| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/Analizador-sem-ntico-de-Pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
+| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/Sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
+| [Comunitour](https://github.com/CyberPenguin777/Comunitour)                                         | Web                    | Prototipo de turismo comunitario actualizado a su versión más completa.   |
 
 <br>
 
