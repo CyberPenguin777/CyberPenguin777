@@ -116,16 +116,16 @@
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://www.instagram.com/p/DSlK4mcijzx/">
+      <a href="https://github.com/CyberPenguin777/sistemas-programables">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sistemas-programables-dark.png">
-          <img src="./assets/cards/sistemas-programables-light.png" alt="Sistemas programables, en mantenimiento" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sistemas-programables-activo-dark.png">
+          <img src="./assets/cards/sistemas-programables-activo-light.png" alt="Sistemas programables en Arduino IDE" width="100%">
         </picture>
       </a>
       <p align="center">
-        <img src="./assets/btn-mantenimiento.svg" alt="En mantenimiento" height="32">
-        &nbsp;
         <a href="https://www.instagram.com/p/DSlK4mcijzx/"><img src="./assets/btn-video.svg" alt="Ver video" height="32"></a>
+        &nbsp;
+        <a href="https://github.com/CyberPenguin777/sistemas-programables"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
