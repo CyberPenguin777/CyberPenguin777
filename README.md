@@ -184,8 +184,8 @@
   <br>
   <a href="https://www.instagram.com/cyberpenguin777/" aria-label="Instagram de CyberPenguin">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-instagram-light.svg">
-      <img src="./assets/icon-instagram-dark.svg" alt="Instagram" width="26" height="26" align="middle">
-    </picture>&nbsp;Instagram
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-light.svg">
+      <img src="./assets/instagram-dark.svg" alt="Instagram" height="26">
+    </picture>
   </a>
 </div>
