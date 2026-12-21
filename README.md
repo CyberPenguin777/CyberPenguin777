@@ -138,8 +138,8 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/fergia-ui">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/contacto-inteligente-dark.png">
-          <img src="./assets/cards/contacto-inteligente-light.png" alt="Fergía UI, interfaz móvil en Flutter" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fergia-ui-dark.png">
+          <img src="./assets/cards/fergia-ui-light.png" alt="Fergía UI, interfaz móvil en Flutter" width="100%">
         </picture>
       </a>
       <p align="center">
