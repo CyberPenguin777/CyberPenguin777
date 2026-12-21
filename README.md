@@ -176,6 +176,12 @@
 
 <br>
 
+<br>
+
+<div align="center">
+  <img src="./assets/penguin-swim.webp" alt="Pingüino nadando bajo el agua" width="100%">
+</div>
+
 <div align="center">
   <br>
   <a href="https://www.instagram.com/cyberpenguin777/#gh-light-mode-only">
