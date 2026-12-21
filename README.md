@@ -103,12 +103,16 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/minirover-dark.png">
-        <img src="./assets/cards/minirover-light.png" alt="MiniRover, en mantenimiento" width="100%">
-      </picture>
+      <a href="https://github.com/CyberPenguin777/minirover">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/minirover-activo-dark.png">
+          <img src="./assets/cards/minirover-activo-light.png" alt="MiniRover de seis ruedas con Arduino Nano y UNO" width="100%">
+        </picture>
+      </a>
       <p align="center">
-        <img src="./assets/btn-mantenimiento.svg" alt="En mantenimiento" height="32">
+        <a href="https://www.instagram.com/reel/DQhWza9EQMe/"><img src="./assets/btn-video.svg" alt="Ver video" height="32"></a>
+        &nbsp;
+        <a href="https://github.com/CyberPenguin777/minirover"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
     <td width="50%" valign="top" align="center">
