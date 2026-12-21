@@ -177,15 +177,11 @@
 <br>
 
 <div align="center">
-  <img src="./assets/penguin-swim.webp" alt="Pingüino nadando bajo el agua" width="100%">
-</div>
-
-<div align="center">
   <br>
   <a href="https://www.instagram.com/cyberpenguin777/" aria-label="Instagram de CyberPenguin">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-instagram-light.svg">
-      <img src="./assets/icon-instagram-dark.svg" alt="Instagram" height="26">
-    </picture>
+      <img src="./assets/icon-instagram-dark.svg" alt="Instagram" height="26" align="middle">
+    </picture>&nbsp;Instagram
   </a>
 </div>
