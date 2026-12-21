@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 34" width="168" height="34" role="img" aria-label="En mantenimiento">
+  <rect x="0" y="0" width="168" height="34" rx="7" fill="#FCAC40" />
+  <g transform="translate(15, 9.5)" fill="none" stroke="#1E1B2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.19 3.94a.62.62 0 0 0 0 .88l1 1a.62.62 0 0 0 .88 0l2.36-2.36a3.75 3.75 0 0 1-4.96 4.96L4.15 12.74a1.32 1.32 0 0 1-1.88-1.88l4.32-4.32a3.75 3.75 0 0 1 4.96-4.96L9.19 3.94z"/>
+  </g>
+  <text x="93" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1E1B2E">En mantenimiento</text>
+</svg>
