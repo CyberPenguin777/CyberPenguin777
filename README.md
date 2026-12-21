@@ -178,10 +178,10 @@
 
 <div align="center">
   <br>
-  <a href="https://www.instagram.com/cyberpenguin777/" aria-label="Instagram de CyberPenguin">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-instagram-light.svg">
-      <img src="./assets/icon-instagram-dark.svg" alt="Instagram" height="26">
-    </picture>
+  <a href="https://www.instagram.com/cyberpenguin777/#gh-light-mode-only">
+    <img src="./assets/icon-instagram-dark.svg" alt="Instagram" height="26">
+  </a>
+  <a href="https://www.instagram.com/cyberpenguin777/#gh-dark-mode-only">
+    <img src="./assets/icon-instagram-light.svg" alt="Instagram" height="26">
   </a>
 </div>
