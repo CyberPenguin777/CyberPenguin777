@@ -1,149 +1,155 @@
-<p align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="CyberPenguin — Pedro Cauich, Ingeniería en Sistemas Computacionales" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" alt="CyberPenguin, Pedro Cauich, Ingeniería en Sistemas Computacionales" width="100%">
   </picture>
-</p>
+</div>
 
-## Proyectos destacados
+<br>
+
+<div align="center">
+  <h2>Proyectos destacados</h2>
+  <p>Aplicaciones web, modelos 3D, servicios en la nube y herramientas de análisis de algoritmos.</p>
+</div>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CyberPenguin777/Cyberpenguins">
+    <td width="50%" valign="top" align="center">
+      <a href="https://cyberpenguins.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cyberpenguins-dark.png">
-          <img src="./assets/cards/cyberpenguins-light.png" alt="Cyberpenguins — NASA Space Apps Challenge 2026" width="100%">
+          <img src="./assets/cards/cyberpenguins-light.png" alt="Cyberpenguins, NASA Space Apps Challenge 2026" width="100%">
         </picture>
       </a>
-      <p align="center">
-        <a href="https://cyberpenguins.vercel.app">Demo en vivo</a> ·
-        <a href="https://github.com/CyberPenguin777/Cyberpenguins">Repositorio</a>
-      </p>
+      <p><a href="https://cyberpenguins.vercel.app">Demo en vivo</a> | <a href="https://github.com/CyberPenguin777/Cyberpenguins">Repositorio</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CyberPenguin777/Starlight_project">
+    <td width="50%" valign="top" align="center">
+      <a href="https://starlight-project-jhc2-peach.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/starlight-dark.png">
-          <img src="./assets/cards/starlight-light.png" alt="Starlight project — Mapas estelares y visor 3D" width="100%">
+          <img src="./assets/cards/starlight-light.png" alt="Starlight project, mapas estelares y visor 3D" width="100%">
         </picture>
       </a>
-      <p align="center">
-        <a href="https://github.com/CyberPenguin777/Starlight_project">Repositorio</a>
-      </p>
+      <p><a href="https://starlight-project-jhc2-peach.vercel.app">Demo en vivo</a> | <a href="https://github.com/CyberPenguin777/Starlight_project">Repositorio</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
+      <a href="https://viva-raices.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/raices-dark.png">
+          <img src="./assets/cards/raices-light.png" alt="Raíces, turismo comunitario en Yucatán" width="100%">
+        </picture>
+      </a>
+      <p><a href="https://viva-raices.vercel.app">Demo en vivo</a> | <a href="https://github.com/CyberPenguin777/Ra-ces">Repositorio</a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/Santa-s_Correspondence">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/santa-dark.png">
-          <img src="./assets/cards/santa-light.png" alt="La correspondencia de Santa — Cloud Run, Firestore y Gemini" width="100%">
+          <img src="./assets/cards/santa-light.png" alt="La correspondencia de Santa, código fuente" width="100%">
         </picture>
       </a>
-      <p align="center">
-        <a href="https://correspondencia-santa-774759284865.us-central1.run.app">Demo en vivo</a> ·
-        <a href="https://github.com/CyberPenguin777/Santa-s_Correspondence">Repositorio</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CyberPenguin777/Ra-ces">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/raices-dark.png">
-          <img src="./assets/cards/raices-light.png" alt="Raíces — Turismo comunitario en Yucatán" width="100%">
-        </picture>
-      </a>
-      <p align="center">
-        <a href="https://github.com/CyberPenguin777/Ra-ces">Repositorio</a>
-      </p>
+      <p><a href="https://github.com/CyberPenguin777/Santa-s_Correspondence">Repositorio</a> (fuera de línea por créditos de nube)</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/grafos-dark.png">
-          <img src="./assets/cards/grafos-light.png" alt="Benchmarking de grafos — Dijkstra y Bellman-Ford" width="100%">
+          <img src="./assets/cards/grafos-light.png" alt="Benchmarking de grafos, Dijkstra y Bellman-Ford" width="100%">
         </picture>
       </a>
-      <p align="center">
-        <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos">Repositorio</a>
-      </p>
+      <p><a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos">Repositorio</a></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-dark.png">
-        <img src="./assets/cards/punto-de-venta-light.png" alt="Punto de venta general — En mantenimiento" width="100%">
+        <img src="./assets/cards/punto-de-venta-light.png" alt="Punto de venta general, en mantenimiento" width="100%">
       </picture>
-      <p align="center">En mantenimiento · Publicación próxima</p>
+      <p>En mantenimiento</p>
     </td>
   </tr>
 </table>
 
-## En mantenimiento y próximos lanzamientos
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%">
+</div>
 
-Espacios reservados para proyectos en proceso de limpieza, documentación o reconstrucción de código.
+<div align="center">
+  <h2>En mantenimiento</h2>
+  <p>Proyectos de hardware, software de escritorio y móvil que estoy limpiando o reconstruyendo antes de subir su código.</p>
+</div>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/minirover-dark.png">
-        <img src="./assets/cards/minirover-light.png" alt="MiniRover — En mantenimiento" width="100%">
+        <img src="./assets/cards/minirover-light.png" alt="MiniRover, en mantenimiento" width="100%">
       </picture>
-      <p align="center">En mantenimiento · Firmware Arduino Nano y Uno</p>
+      <p>En mantenimiento</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://www.instagram.com/p/DSlK4mcijzx/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sistemas-programables-dark.png">
-          <img src="./assets/cards/sistemas-programables-light.png" alt="Sistemas programables — En mantenimiento" width="100%">
+          <img src="./assets/cards/sistemas-programables-light.png" alt="Sistemas programables, en mantenimiento" width="100%">
         </picture>
       </a>
-      <p align="center">
-        En mantenimiento · <a href="https://www.instagram.com/p/DSlK4mcijzx/">Ver video de demostración</a>
-      </p>
+      <p>En mantenimiento | <a href="https://www.instagram.com/p/DSlK4mcijzx/">Video de demostración</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/guia-segura-dark.png">
-        <img src="./assets/cards/guia-segura-light.png" alt="Guía Segura InnovaTecNM — En mantenimiento" width="100%">
+        <img src="./assets/cards/guia-segura-light.png" alt="Guía Segura InnovaTecNM, en mantenimiento" width="100%">
       </picture>
-      <p align="center">En mantenimiento · Reconstrucción y modelo 3D</p>
+      <p>En mantenimiento</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/contacto-inteligente-dark.png">
-        <img src="./assets/cards/contacto-inteligente-light.png" alt="Contacto inteligente UI InnovaTecNM — En mantenimiento" width="100%">
+        <img src="./assets/cards/contacto-inteligente-light.png" alt="Contacto inteligente UI InnovaTecNM, en mantenimiento" width="100%">
       </picture>
-      <p align="center">En mantenimiento · Interfaz móvil y modelo 3D</p>
+      <p>En mantenimiento</p>
     </td>
   </tr>
 </table>
 
-## Stack técnico
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%">
+</div>
 
-<p align="center">
+<div align="center">
+  <h2>Tecnologías</h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.png">
-    <img src="./assets/stack-light.png" alt="Stack técnico de CyberPenguin" width="100%">
+    <img src="./assets/stack-light.png" alt="Tecnologías y herramientas" width="100%">
   </picture>
-</p>
+</div>
 
-## Otros repositorios públicos
+<br>
 
-| Repositorio | Área | Descripción |
+<div align="center">
+  <h2>Otros repositorios</h2>
+</div>
+
+| Repositorio | Área | Qué resuelve |
 | :--- | :--- | :--- |
-| [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | Colección consolidada de 17 prácticas y proyectos de Ingeniería en Sistemas. |
-| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/Proyecto-final-de-graficaci-n) | Gráficos 3D | Curvas de Bézier, extrusión 3D y matrices homogéneas en NumPy puro. |
-| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/Monitor-UCI-en-ensamblador) | Bajo nivel | Monitor de signos vitales en ensamblador x86 (16 y 32 bits). |
-| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/Analizador-sem-ntico-de-Pascal) | Compiladores | Verificación de tipos y tabla de símbolos para Pascal en PHP. |
-| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/Sistema-solar-interactivo) | Visión por computadora | Control gestual de planetas con MediaPipe Hands y modo táctil. |
-| [Comunitour](https://github.com/CyberPenguin777/Comunitour) | Hackatón web | Plataforma web de turismo comunitario consolidada en su versión más completa. |
+| [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | Reúne 17 prácticas y proyectos de la carrera en un solo lugar. |
+| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/Proyecto-final-de-graficaci-n) | Gráficos 3D | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro. |
+| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/Monitor-UCI-en-ensamblador) | Bajo nivel | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits. |
+| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/Analizador-sem-ntico-de-Pascal) | Compiladores | Validación de tipos y tabla de símbolos para Pascal en PHP. |
+| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/Sistema-solar-interactivo) | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
+| [Comunitour](https://github.com/CyberPenguin777/Comunitour) | Web | Prototipo de turismo comunitario actualizado a su versión más completa. |
 
-## Contacto
-
-- Instagram: [@cyberpenguin777](https://www.instagram.com/cyberpenguin777/)
-- GitHub: [CyberPenguin777](https://github.com/CyberPenguin777)
+<div align="center">
+  <br>
+  <p>
+    <a href="https://www.instagram.com/cyberpenguin777/">Instagram (@cyberpenguin777)</a> |
+    <a href="https://github.com/CyberPenguin777">GitHub</a>
+  </p>
+</div>

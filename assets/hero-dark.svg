@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="CyberPenguin, Pedro Cauich, Ingeniería en Sistemas Computacionales">
+  <style>
+    .slide-a { animation: glideA 6.5s ease-in-out infinite; }
+    .slide-b { animation: glideB 7.8s ease-in-out infinite; }
+    .slide-c { animation: glideC 5.6s ease-in-out infinite; }
+    .bob { animation: bob 4.8s ease-in-out infinite; }
+    @keyframes glideA { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(22px); } }
+    @keyframes glideB { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-20px); } }
+    @keyframes glideC { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(16px); } }
+    @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-a, .slide-b, .slide-c, .bob { animation: none; }
+    }
+  </style>
+  <defs>
+    <mask id="cpMonoWhiteMask" maskUnits="userSpaceOnUse" x="6" y="8" width="124" height="124">
+      <rect x="6" y="8" width="124" height="124" fill="#000000" />
+      <path d="M 42.81 71.94 C 33.12 77.75, 33.12 92.28, 40.88 96.16 Z" fill="#FFFFFF" />
+      <path d="M 93.19 71.94 C 102.88 77.75, 102.88 92.28, 95.12 96.16 Z" fill="#FFFFFF" />
+      <path d="M 68.00 43.84 C 91.06 43.84, 95.12 48.64, 95.12 75.81 C 95.12 102.99, 91.06 107.78, 68.00 107.78 C 44.94 107.78, 40.88 102.99, 40.88 75.81 C 40.88 48.64, 44.94 43.84, 68.00 43.84 Z" fill="#FFFFFF" />
+      <path d="M 68.00 62.25 C 83.65 62.25, 86.41 65.45, 86.41 83.56 C 86.41 101.68, 83.65 104.88, 68.00 104.88 C 52.35 104.88, 49.59 101.68, 49.59 83.56 C 49.59 65.45, 52.35 62.25, 68.00 62.25 Z" fill="#000000" />
+      <path d="M 68.00 50.62 C 86.31 50.62, 89.80 52.33, 89.80 61.28 C 89.80 70.23, 86.31 71.94, 68.00 71.94 C 49.69 71.94, 46.20 70.23, 46.20 61.28 C 46.20 52.33, 49.69 50.62, 68.00 50.62 Z" fill="#000000" />
+      <circle cx="59.77" cy="61.28" r="3.29" fill="#FFFFFF" />
+      <circle cx="76.23" cy="61.28" r="3.29" fill="#FFFFFF" />
+      <path d="M 68.00 69.27 C 72.77 69.27, 73.81 69.93, 73.81 72.91 C 73.81 75.89, 72.77 76.54, 68.00 76.54 C 63.23 76.54, 62.19 75.89, 62.19 72.91 C 62.19 69.93, 63.23 69.27, 68.00 69.27 Z" fill="#FFFFFF" />
+    </mask>
+    <clipPath id="heroClipDark">
+      <rect x="0" y="0" width="1200" height="320" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClipDark)">
+    <rect x="0" y="0" width="1200" height="320" fill="#1E1B2E" />
+
+    <!-- Animated flat color bars along bottom edge -->
+    <rect class="slide-a" x="-30" y="294" width="440" height="12" rx="6" fill="#FCAC40" />
+    <rect class="slide-b" x="390" y="294" width="420" height="12" rx="6" fill="#D1ADED" />
+    <rect class="slide-c" x="790" y="294" width="440" height="12" rx="6" fill="#ADEDC7" />
+
+    <!-- Balanced edge geometric marks -->
+    <circle class="slide-c" cx="84" cy="66" r="10" fill="#ADEDC7" />
+    <rect class="slide-a" x="110" y="106" width="38" height="7" rx="3.5" fill="#FCAC40" />
+    <rect class="slide-b" x="1090" y="56" width="20" height="20" rx="5" fill="#D1ADED" />
+    <circle class="slide-a" cx="1128" cy="108" r="8" fill="#FCAC40" />
+
+    <!-- Centered official monochrome logo (wrapper handles CSS animation safely) -->
+    <g class="bob">
+      <g transform="translate(362, 34) scale(1.18)">
+        <path d="M 68.00 14.20 C 115.99 14.20, 123.80 22.01, 123.80 70.00 C 123.80 117.99, 115.99 125.80, 68.00 125.80 C 20.01 125.80, 12.20 117.99, 12.20 70.00 C 12.20 22.01, 20.01 14.20, 68.00 14.20 Z" fill="none" stroke="#FAF9F6" stroke-opacity="0.45" stroke-width="1.94" />
+        <rect x="6" y="8" width="124" height="124" fill="#FAF9F6" mask="url(#cpMonoWhiteMask)" />
+        <rect x="52.50" y="103.91" width="11.62" height="5.33" rx="2.66" fill="#FAF9F6" />
+        <rect x="71.88" y="103.91" width="11.62" height="5.33" rx="2.66" fill="#FAF9F6" />
+        <line x1="68.00" y1="43.84" x2="68.00" y2="35.12" stroke="#FAF9F6" stroke-width="2.42" stroke-linecap="round" />
+        <circle cx="68.00" cy="32.22" r="3.63" fill="none" stroke="#FAF9F6" stroke-width="1.74" />
+        <path d="M 68.00 50.62 C 86.31 50.62, 89.80 52.33, 89.80 61.28 C 89.80 70.23, 86.31 71.94, 68.00 71.94 C 49.69 71.94, 46.20 70.23, 46.20 61.28 C 46.20 52.33, 49.69 50.62, 68.00 50.62 Z" fill="none" stroke="#FAF9F6" stroke-width="1.74" />
+        <text x="142" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#FAF9F6">CyberPenguin</text>
+        <text x="142" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16.5" font-weight="600" letter-spacing="0.1" fill="#FAF9F6" fill-opacity="0.80">Tecnocreatividad</text>
+      </g>
+    </g>
+
+    <!-- Centered subtitle and concise line -->
+    <text x="600" y="226" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FAF9F6">Pedro Cauich, Ingeniería en Sistemas Computacionales</text>
+    <text x="600" y="256" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#D5D0E0">Código web, nube, gráficos 3D y prototipos físicos. Todo hecho para probarse.</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#34304C" stroke-width="1.5" />
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="1200" height="10" role="presentation">
+  <style>
+    .d1 { animation: m1 5.5s ease-in-out infinite; }
+    .d2 { animation: m2 6.8s ease-in-out infinite; }
+    .d3 { animation: m3 5.2s ease-in-out infinite; }
+    @keyframes m1 { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(18px); } }
+    @keyframes m2 { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-16px); } }
+    @keyframes m3 { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(14px); } }
+    @media (prefers-reduced-motion: reduce) { .d1, .d2, .d3 { animation: none; } }
+  </style>
+  <rect class="d1" x="280" y="2" width="200" height="6" rx="3" fill="#FCAC40" />
+  <rect class="d2" x="500" y="2" width="200" height="6" rx="3" fill="#D1ADED" />
+  <rect class="d3" x="720" y="2" width="200" height="6" rx="3" fill="#ADEDC7" />
+</svg>
