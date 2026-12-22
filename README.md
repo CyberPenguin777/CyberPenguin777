@@ -21,6 +21,8 @@
         </picture>
       </a>
       <p align="center">
+        <a href="https://punto-de-venta-ssap.onrender.com"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
+        &nbsp;
         <a href="https://github.com/CyberPenguin777/punto-de-venta"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
