@@ -167,7 +167,6 @@
       <h3>Proyectos que compartí en redes sociales</h3>
       <p><a href="https://github.com/CyberPenguin777/fourier-drawing">Dibujo con series de Fourier</a> · <a href="https://github.com/CyberPenguin777/girasol">Girasol en Python</a> · <a href="https://github.com/CyberPenguin777/solar-system-3d">Sistema solar en 3D</a></p>
       <p><a href="https://github.com/CyberPenguin777/semaforo-java">Simulación de semáforos en Java</a> · <a href="https://github.com/CyberPenguin777/proyectos-escolares/tree/main/lcd-con-arduino">Pantalla LCD con Arduino</a></p>
-      <p><a href="https://github.com/CyberPenguin777/sistemas-programables/tree/main/acceso-rfid">Acceso por tarjeta RFID</a> · <a href="https://github.com/CyberPenguin777/sistemas-programables/tree/main/puerta-corrediza">Puerta corrediza</a></p>
     </td>
   </tr>
 </table>
