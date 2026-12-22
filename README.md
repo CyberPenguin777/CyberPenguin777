@@ -205,10 +205,24 @@
 
 <div align="center">
   <br>
-  <a href="https://www.instagram.com/cyberpenguin777/#gh-light-mode-only">
-    <img src="./assets/icon-instagram-light.svg" alt="Instagram" height="26">
+  <a href="https://www.instagram.com/cyberpenguin777/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-instagram-dark.svg">
+      <img src="./assets/icon-instagram-light.svg" alt="Instagram" height="26">
+    </picture>
   </a>
-  <a href="https://www.instagram.com/cyberpenguin777/#gh-dark-mode-only">
-    <img src="./assets/icon-instagram-dark.svg" alt="Instagram" height="26">
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@cyber_penguin777">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-tiktok-dark.svg">
+      <img src="./assets/icon-tiktok-light.svg" alt="TikTok" height="26">
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pedro-antonio-cauich-pat/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-linkedin-dark.svg">
+      <img src="./assets/icon-linkedin-light.svg" alt="LinkedIn" height="26">
+    </picture>
   </a>
 </div>
