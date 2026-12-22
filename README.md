@@ -80,12 +80,14 @@
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-dark.png">
-        <img src="./assets/cards/punto-de-venta-light.png" alt="Punto de venta general, en mantenimiento" width="100%">
-      </picture>
+      <a href="https://github.com/CyberPenguin777/punto-de-venta-general">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-activo-dark.png">
+          <img src="./assets/cards/punto-de-venta-activo-light.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
+        </picture>
+      </a>
       <p align="center">
-        <img src="./assets/btn-mantenimiento.svg" alt="En mantenimiento" height="32">
+        <a href="https://github.com/CyberPenguin777/punto-de-venta-general"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
@@ -96,8 +98,8 @@
 </div>
 
 <div align="center">
-  <h2>En mantenimiento</h2>
-  <p>Proyectos de hardware, software de escritorio y móvil en proceso de limpieza o reconstrucción.</p>
+  <h2>Hardware y aplicaciones</h2>
+  <p>Proyectos de electrónica, robótica y desarrollo móvil con código y documentación pública.</p>
 </div>
 
 <table>
