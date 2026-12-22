@@ -17,7 +17,7 @@
       <a href="https://github.com/CyberPenguin777/punto-de-venta">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-dark-v2.svg">
-          <img src="./assets/cards/punto-de-venta-light-v2.svg" alt="Punto de venta, sistema web PHP y MySQL" width="100%">
+          <img src="./assets/cards/punto-de-venta-light-v2.svg" alt="Punto de venta, sistema web. Lenguaje: PHP. Framework: Yii 2. Base de datos: MySQL." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -30,7 +30,7 @@
       <a href="https://viva-raices.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/raices-dark.png">
-          <img src="./assets/cards/raices-light.png" alt="Raíces, turismo comunitario en Yucatán" width="100%">
+          <img src="./assets/cards/raices-light.png" alt="Raíces, turismo comunitario en Yucatán. Lenguaje: TypeScript. Framework: Next.js. Plataforma: Supabase." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -45,7 +45,7 @@
       <a href="https://cyberpenguins-eight.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cyberpenguins-dark.png">
-          <img src="./assets/cards/cyberpenguins-light.png" alt="CyberPenguins, NASA Space Apps Challenge 2026" width="100%">
+          <img src="./assets/cards/cyberpenguins-light.png" alt="CyberPenguins, NASA Space Apps Challenge 2026. Lenguaje: JavaScript. Biblioteca: Three.js. Herramienta: Vite." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -58,7 +58,7 @@
       <a href="https://starlight-project-jhc2-peach.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/starlight-dark.png">
-          <img src="./assets/cards/starlight-light.png" alt="Starlight Project, mapas estelares y visor 3D" width="100%">
+          <img src="./assets/cards/starlight-light.png" alt="Starlight Project, mapas estelares y visor 3D. Lenguaje: TypeScript. Framework: Next.js. Biblioteca: Three.js." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -73,7 +73,7 @@
       <a href="https://github.com/CyberPenguin777/Santa-s_Correspondence">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/santa-dark.png">
-          <img src="./assets/cards/santa-light.png" alt="La correspondencia de Santa, código fuente" width="100%">
+          <img src="./assets/cards/santa-light.png" alt="La correspondencia de Santa, código fuente. Lenguaje: TypeScript. Framework: Next.js. Base de datos: Firestore." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -84,7 +84,7 @@
       <a href="https://github.com/CyberPenguin777/benchmarking-de-grafos">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/grafos-dark.png">
-          <img src="./assets/cards/grafos-light.png" alt="Benchmarking de grafos, Dijkstra y Bellman-Ford" width="100%">
+          <img src="./assets/cards/grafos-light.png" alt="Benchmarking de grafos, Dijkstra y Bellman-Ford. Lenguaje: Python. Biblioteca: SciPy. Interfaz: CustomTkinter." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -108,7 +108,7 @@
       <a href="https://github.com/CyberPenguin777/mini-rover">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/minirover-activo-dark.png">
-          <img src="./assets/cards/minirover-activo-light.png" alt="MiniRover de seis ruedas con Arduino Nano y UNO" width="100%">
+          <img src="./assets/cards/minirover-activo-light.png" alt="Mini Rover de seis ruedas. Lenguaje: C++. Placas: Nano y Uno. Comunicación: I²C." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -121,7 +121,7 @@
       <a href="https://github.com/CyberPenguin777/sistemas-programables">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sistemas-programables-activo-dark.png">
-          <img src="./assets/cards/sistemas-programables-activo-light.png" alt="Sistemas programables en Arduino IDE" width="100%">
+          <img src="./assets/cards/sistemas-programables-activo-light.png" alt="Sistemas programables. Lenguaje: C++. Plataforma: Arduino. Biblioteca: ArduinoBLE." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -136,7 +136,7 @@
       <a href="https://github.com/CyberPenguin777/guia-segura">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/guia-segura-card-dark.png">
-          <img src="./assets/cards/guia-segura-card-light.png" alt="Guía segura, bastón ultrasónico" width="100%">
+          <img src="./assets/cards/guia-segura-card-light.png" alt="Guía segura, bastón ultrasónico. Lenguaje: C++. Placa: Arduino Nano. Sensor: HC-SR04." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -147,7 +147,7 @@
       <a href="https://github.com/CyberPenguin777/fergia-ui">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fergia-ui-dark.png">
-          <img src="./assets/cards/fergia-ui-light.png" alt="Fergía UI, interfaz móvil en Flutter" width="100%">
+          <img src="./assets/cards/fergia-ui-light.png" alt="Fergía UI, interfaz móvil. Lenguaje: Dart. Framework: Flutter. Biblioteca: Provider." width="100%">
         </picture>
       </a>
       <p align="center">
@@ -175,7 +175,7 @@
   <h2>Tecnologías</h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.png">
-    <img src="./assets/stack-light.png" alt="Tecnologías y herramientas" width="100%">
+    <img src="./assets/stack-light.png" alt="Lenguajes: TypeScript, JavaScript, Python, PHP, Java, C++ (Arduino), Dart, ensamblador x86, SQL, HTML y CSS. Frameworks y bibliotecas: Next.js, React, Flutter, Yii 2, Three.js, Tailwind CSS, NumPy, SciPy y Matplotlib. Bases de datos y herramientas: MySQL, PostgreSQL, Supabase, Firestore, Git, Vite y Cloud Run." width="100%">
   </picture>
 </div>
 
