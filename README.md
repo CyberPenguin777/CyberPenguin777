@@ -177,7 +177,7 @@
 
 | Repositorio                                                                                         | Área                   | Qué resuelve                                                              |
 | :-------------------------------------------------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------ |
-| [Proyectos escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 17 prácticas y proyectos de la carrera en un solo lugar.            |
+| [Proyectos escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 16 prácticas y proyectos de la carrera en un solo lugar.            |
 | [Proyecto de graficación](https://github.com/CyberPenguin777/proyecto-graficacion)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
 | [Monitor UCI en ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
 | [Analizador semántico de Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
