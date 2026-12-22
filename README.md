@@ -17,8 +17,8 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/punto-de-venta">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-panel-claro.svg">
-          <img src="./assets/cards/punto-de-venta-activo-light.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-dark-v2.svg">
+          <img src="./assets/cards/punto-de-venta-light-v2.svg" alt="Punto de venta, sistema web PHP y MySQL" width="100%">
         </picture>
       </a>
       <p align="center">
@@ -44,7 +44,7 @@
       <a href="https://cyberpenguins.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cyberpenguins-dark.png">
-          <img src="./assets/cards/cyberpenguins-light.png" alt="Cyberpenguins, NASA Space Apps Challenge 2026" width="100%">
+          <img src="./assets/cards/cyberpenguins-light.png" alt="CyberPenguins, NASA Space Apps Challenge 2026" width="100%">
         </picture>
       </a>
       <p align="center">
@@ -57,7 +57,7 @@
       <a href="https://starlight-project-jhc2-peach.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/starlight-dark.png">
-          <img src="./assets/cards/starlight-light.png" alt="Starlight project, mapas estelares y visor 3D" width="100%">
+          <img src="./assets/cards/starlight-light.png" alt="Starlight Project, mapas estelares y visor 3D" width="100%">
         </picture>
       </a>
       <p align="center">
@@ -177,11 +177,11 @@
 
 | Repositorio                                                                                         | Área                   | Qué resuelve                                                              |
 | :-------------------------------------------------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------ |
-| [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 17 prácticas y proyectos de la carrera en un solo lugar.            |
-| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/proyecto-graficacion)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
-| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
-| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
-| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
+| [Proyectos escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 17 prácticas y proyectos de la carrera en un solo lugar.            |
+| [Proyecto de graficación](https://github.com/CyberPenguin777/proyecto-graficacion)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
+| [Monitor UCI en ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
+| [Analizador semántico de Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
+| [Sistema solar interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
 | [Comunitour](https://github.com/CyberPenguin777/comunitour)                                         | Web                    | Prototipo de turismo comunitario actualizado a su versión más completa.   |
 
 <br>
