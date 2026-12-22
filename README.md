@@ -17,7 +17,7 @@
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/punto-de-venta-general">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-activo-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-panel-claro.svg">
           <img src="./assets/cards/punto-de-venta-activo-dark.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
         </picture>
       </a>
