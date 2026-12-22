@@ -15,6 +15,32 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
+      <a href="https://github.com/CyberPenguin777/punto-de-venta-general">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-activo-light.png">
+          <img src="./assets/cards/punto-de-venta-activo-dark.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
+        </picture>
+      </a>
+      <p align="center">
+        <a href="https://github.com/CyberPenguin777/punto-de-venta-general"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://viva-raices.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/raices-dark.png">
+          <img src="./assets/cards/raices-light.png" alt="Raíces, turismo comunitario en Yucatán" width="100%">
+        </picture>
+      </a>
+      <p align="center">
+        <a href="https://viva-raices.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
+        &nbsp;
+        <a href="https://github.com/CyberPenguin777/Ra-ces"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
       <a href="https://cyberpenguins.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cyberpenguins-dark.png">
@@ -43,19 +69,6 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://viva-raices.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/raices-dark.png">
-          <img src="./assets/cards/raices-light.png" alt="Raíces, turismo comunitario en Yucatán" width="100%">
-        </picture>
-      </a>
-      <p align="center">
-        <a href="https://viva-raices.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
-        &nbsp;
-        <a href="https://github.com/CyberPenguin777/Ra-ces"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/Santa-s_Correspondence">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/santa-dark.png">
@@ -66,8 +79,6 @@
         <a href="https://github.com/CyberPenguin777/Santa-s_Correspondence"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos">
         <picture>
@@ -77,17 +88,6 @@
       </a>
       <p align="center">
         <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/CyberPenguin777/punto-de-venta-general">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-activo-dark.png">
-          <img src="./assets/cards/punto-de-venta-activo-light.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
-        </picture>
-      </a>
-      <p align="center">
-        <a href="https://github.com/CyberPenguin777/punto-de-venta-general"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
