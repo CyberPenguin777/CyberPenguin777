@@ -9,7 +9,6 @@
 
 <div align="center">
   <h2>Proyectos destacados</h2>
-  <p>Aplicaciones web, mapas interactivos, servicios en la nube y análisis de algoritmos.</p>
 </div>
 
 <table>
@@ -99,7 +98,6 @@
 
 <div align="center">
   <h2>Hardware y aplicaciones</h2>
-  <p>Proyectos de electrónica, robótica y desarrollo móvil con código y documentación pública.</p>
 </div>
 
 <table>
@@ -175,16 +173,14 @@
   <h2>Otros repositorios</h2>
 </div>
 
-| Repositorio                                                                                         | Área                   | Qué resuelve                                                              |
-| :-------------------------------------------------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------ |
-| [Proyectos escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 16 prácticas y proyectos de la carrera en un solo lugar.            |
-| [Proyecto de graficación](https://github.com/CyberPenguin777/proyecto-graficacion)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
-| [Monitor UCI en ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
-| [Analizador semántico de Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
-| [Sistema solar interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
-| [Comunitour](https://github.com/CyberPenguin777/comunitour)                                         | Web                    | Prototipo de turismo comunitario actualizado a su versión más completa.   |
-
-<br>
+| Proyecto | Área | Para qué sirve |
+| :--- | :--- | :--- |
+| [Proyectos escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | 16 prácticas para experimentar con simulaciones y sistemas de cómputo. |
+| [Proyecto de graficación](https://github.com/CyberPenguin777/proyecto-graficacion) | Gráficos 3D | Modela figuras en 3D con curvas de Bézier y transformaciones en NumPy. |
+| [Monitor UCI en ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador) | Bajo nivel | Simula la lectura de signos vitales en ensamblador x86 de 16 y 32 bits. |
+| [Analizador semántico de Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores | Detecta incompatibilidades de tipos en programas escritos en Pascal. |
+| [Sistema solar interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo) | Visión por computadora | Permite explorar los planetas con gestos de la mano o desde una pantalla táctil. |
+| [ComuniTour](https://github.com/CyberPenguin777/comunitour) | Web | Ayuda a elegir destinos y actividades de turismo comunitario en Yucatán. |
 
 <br>
 
