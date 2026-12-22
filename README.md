@@ -40,14 +40,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://cyberpenguins.vercel.app">
+      <a href="https://cyberpenguins-eight.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cyberpenguins-dark.png">
           <img src="./assets/cards/cyberpenguins-light.png" alt="CyberPenguins, NASA Space Apps Challenge 2026" width="100%">
         </picture>
       </a>
       <p align="center">
-        <a href="https://cyberpenguins.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
+        <a href="https://cyberpenguins-eight.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
         &nbsp;
         <a href="https://github.com/CyberPenguin777/cyberpenguins"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
