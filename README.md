@@ -189,7 +189,7 @@
 
 | Proyecto | Área | Para qué sirve |
 | :--- | :--- | :--- |
-| [Proyectos&nbsp;escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | 16&nbsp;prácticas&nbsp;de&nbsp;simulación<br>y&nbsp;desarrollo&nbsp;de&nbsp;software. |
+| [Proyectos&nbsp;escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | 12&nbsp;prácticas&nbsp;de&nbsp;simulación<br>y&nbsp;desarrollo&nbsp;de&nbsp;software. |
 | [Proyecto&nbsp;de&nbsp;graficación](https://github.com/CyberPenguin777/proyecto-graficacion) | Gráficos 3D | Modela&nbsp;figuras&nbsp;en&nbsp;3D&nbsp;con<br>curvas&nbsp;de&nbsp;Bézier&nbsp;y&nbsp;NumPy. |
 | [Monitor&nbsp;UCI&nbsp;en&nbsp;ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador) | Bajo nivel | Simula&nbsp;un&nbsp;monitor&nbsp;de&nbsp;UCI<br>en&nbsp;x86&nbsp;de&nbsp;16&nbsp;y&nbsp;de&nbsp;32&nbsp;bits. |
 | [Sistema&nbsp;solar&nbsp;interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo) | Visión por computadora | Controla&nbsp;los&nbsp;planetas&nbsp;con<br>gestos&nbsp;o&nbsp;la&nbsp;pantalla&nbsp;táctil. |
