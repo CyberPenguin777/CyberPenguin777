@@ -15,14 +15,14 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/CyberPenguin777/punto-de-venta-general">
+      <a href="https://github.com/CyberPenguin777/punto-de-venta">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/punto-de-venta-panel-claro.svg">
           <img src="./assets/cards/punto-de-venta-activo-light.png" alt="Punto de venta general, sistema web PHP y MySQL" width="100%">
         </picture>
       </a>
       <p align="center">
-        <a href="https://github.com/CyberPenguin777/punto-de-venta-general"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/punto-de-venta"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
     <td width="50%" valign="top" align="center">
@@ -35,7 +35,7 @@
       <p align="center">
         <a href="https://viva-raices.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
         &nbsp;
-        <a href="https://github.com/CyberPenguin777/Ra-ces"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/raices"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
@@ -50,7 +50,7 @@
       <p align="center">
         <a href="https://cyberpenguins.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
         &nbsp;
-        <a href="https://github.com/CyberPenguin777/Cyberpenguins"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/cyberpenguins"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
     <td width="50%" valign="top" align="center">
@@ -63,7 +63,7 @@
       <p align="center">
         <a href="https://starlight-project-jhc2-peach.vercel.app"><img src="./assets/btn-sitio.svg" alt="Ver sitio" height="32"></a>
         &nbsp;
-        <a href="https://github.com/CyberPenguin777/Starlight_project"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/starlight-project"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
@@ -80,14 +80,14 @@
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos">
+      <a href="https://github.com/CyberPenguin777/benchmarking-de-grafos">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/grafos-dark.png">
           <img src="./assets/cards/grafos-light.png" alt="Benchmarking de grafos, Dijkstra y Bellman-Ford" width="100%">
         </picture>
       </a>
       <p align="center">
-        <a href="https://github.com/CyberPenguin777/Sistema-de-benchmarking-de-grafos"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/benchmarking-de-grafos"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
   </tr>
@@ -105,7 +105,7 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="https://github.com/CyberPenguin777/minirover">
+      <a href="https://github.com/CyberPenguin777/mini-rover">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/minirover-activo-dark.png">
           <img src="./assets/cards/minirover-activo-light.png" alt="MiniRover de seis ruedas con Arduino Nano y UNO" width="100%">
@@ -114,7 +114,7 @@
       <p align="center">
         <a href="https://www.instagram.com/reel/DQhWza9EQMe/"><img src="./assets/btn-video.svg" alt="Ver video" height="32"></a>
         &nbsp;
-        <a href="https://github.com/CyberPenguin777/minirover"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
+        <a href="https://github.com/CyberPenguin777/mini-rover"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
     </td>
     <td width="50%" valign="top" align="center">
@@ -178,11 +178,11 @@
 | Repositorio                                                                                         | Área                   | Qué resuelve                                                              |
 | :-------------------------------------------------------------------------------------------------- | :--------------------- | :------------------------------------------------------------------------ |
 | [proyectos-escolares](https://github.com/CyberPenguin777/proyectos-escolares)                       | Archivo académico      | Reúne 17 prácticas y proyectos de la carrera en un solo lugar.            |
-| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/Proyecto-final-de-graficaci-n)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
-| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/Monitor-UCI-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
-| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/Analizador-sem-ntico-de-Pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
-| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/Sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
-| [Comunitour](https://github.com/CyberPenguin777/Comunitour)                                         | Web                    | Prototipo de turismo comunitario actualizado a su versión más completa.   |
+| [Proyecto-final-de-graficaci-n](https://github.com/CyberPenguin777/proyecto-graficacion)   | Gráficos 3D            | Curvas de Bézier, extrusión y matrices homogéneas en NumPy puro.          |
+| [Monitor-UCI-en-ensamblador](https://github.com/CyberPenguin777/monitor-uci-en-ensamblador)         | Bajo nivel             | Monitor de signos vitales en ensamblador x86 de 16 y 32 bits.             |
+| [Analizador-sem-ntico-de-Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores           | Validación de tipos y tabla de símbolos para Pascal en PHP.               |
+| [Sistema-solar-interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo)           | Visión por computadora | Planetas controlados por gestos con MediaPipe Hands o en pantalla táctil. |
+| [Comunitour](https://github.com/CyberPenguin777/comunitour)                                         | Web                    | Prototipo de turismo comunitario actualizado a su versión más completa.   |
 
 <br>
 
