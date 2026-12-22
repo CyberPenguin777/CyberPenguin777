@@ -173,6 +173,8 @@
   <h2>Otros repositorios</h2>
 </div>
 
+<div align="center">
+
 | Proyecto | Área | Para qué sirve |
 | :--- | :--- | :--- |
 | [Proyectos&nbsp;escolares](https://github.com/CyberPenguin777/proyectos-escolares) | Archivo académico | 16&nbsp;prácticas&nbsp;de&nbsp;simulación<br>y&nbsp;desarrollo&nbsp;de&nbsp;software. |
@@ -181,6 +183,8 @@
 | [Analizador&nbsp;semántico&nbsp;de&nbsp;Pascal](https://github.com/CyberPenguin777/analizador-semantico-de-pascal) | Compiladores | Detecta&nbsp;errores&nbsp;de&nbsp;tipos<br>en&nbsp;programas&nbsp;de&nbsp;Pascal. |
 | [Sistema&nbsp;solar&nbsp;interactivo](https://github.com/CyberPenguin777/sistema-solar-interactivo) | Visión por computadora | Controla&nbsp;los&nbsp;planetas&nbsp;con<br>gestos&nbsp;o&nbsp;la&nbsp;pantalla&nbsp;táctil. |
 | [ComuniTour](https://github.com/CyberPenguin777/comunitour) | Web | Sugiere&nbsp;rutas&nbsp;de&nbsp;turismo<br>comunitario&nbsp;en&nbsp;Yucatán. |
+
+</div>
 
 <br>
 
