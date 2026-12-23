@@ -25,6 +25,7 @@
         &nbsp;
         <a href="https://github.com/CyberPenguin777/punto-de-venta"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
+      <p>Si la demo lleva tiempo sin uso, Render puede tardar cerca de un minuto en iniciarla.</p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://viva-raices.vercel.app">
@@ -165,8 +166,11 @@
   <tr>
     <td align="center" width="900">
       <h3>Proyectos que compartí en redes sociales</h3>
-      <p><a href="https://github.com/CyberPenguin777/fourier-drawing">Dibujo con series de Fourier</a> · <a href="https://github.com/CyberPenguin777/girasol">Girasol en Python</a> · <a href="https://github.com/CyberPenguin777/solar-system-3d">Sistema solar en 3D</a></p>
-      <p><a href="https://github.com/CyberPenguin777/semaforo-java">Simulación de semáforos en Java</a> · <a href="https://github.com/CyberPenguin777/proyectos-escolares/tree/main/lcd-con-arduino">Pantalla LCD con Arduino</a></p>
+      <p><a href="https://github.com/CyberPenguin777/fourier-drawing">Dibujo con series de Fourier</a></p>
+      <p><a href="https://github.com/CyberPenguin777/girasol">Girasol en Python</a></p>
+      <p><a href="https://github.com/CyberPenguin777/solar-system-3d">Sistema solar en 3D</a></p>
+      <p><a href="https://github.com/CyberPenguin777/semaforo-java">Simulación de semáforos en Java</a></p>
+      <p><a href="https://github.com/CyberPenguin777/proyectos-escolares/tree/main/lcd-con-arduino">Pantalla LCD con Arduino</a></p>
     </td>
   </tr>
 </table>
