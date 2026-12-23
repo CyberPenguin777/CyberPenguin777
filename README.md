@@ -25,7 +25,6 @@
         &nbsp;
         <a href="https://github.com/CyberPenguin777/punto-de-venta"><img src="./assets/btn-repo.svg" alt="Ver repositorio" height="32"></a>
       </p>
-      <p>Si la demo lleva tiempo sin uso, Render puede tardar cerca de un minuto en iniciarla.</p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://viva-raices.vercel.app">
